@@ -55,6 +55,9 @@ match the widget so the two blend together.
 
 ## Installing on a new machine
 
+For a whole new Chromebook (firmware, Debian, system hardening), follow
+`NEW-MACHINE.md` first. It runs `system/setup-system.sh` before the steps below.
+
 ```
 git clone <this repo> ~/dotfiles
 ~/dotfiles/install.sh

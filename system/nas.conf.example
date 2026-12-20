@@ -1,0 +1,7 @@
+# Copy to nas.conf (which git ignores) and fill in. Used by setup-system.sh --nas.
+NAS=//192.168.1.10
+# Shares, one per line: share name (spaces as \040)|mount point
+SHARES='
+files|/mnt/nas/files
+My\040Media|/mnt/nas/my-media
+'

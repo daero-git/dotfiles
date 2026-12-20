@@ -48,6 +48,7 @@ mkdir -p "$CONFIG/conky/scripts"
 backup_and_link "$DOTFILES/conky/scripts/month_calendar.py" "$CONFIG/conky/scripts/month_calendar.py"
 backup_and_link "$DOTFILES/conky/scripts/weather.py" "$CONFIG/conky/scripts/weather.py"
 backup_and_link "$DOTFILES/conky/scripts/moon.py" "$CONFIG/conky/scripts/moon.py"
+backup_and_link "$DOTFILES/conky/scripts/continents_data.py" "$CONFIG/conky/scripts/continents_data.py"
 
 echo "==> Linking Variety wallpaper config"
 backup_and_link "$DOTFILES/variety/variety.conf" "$CONFIG/variety/variety.conf"
@@ -57,7 +58,6 @@ chmod +x "$CONFIG/variety/scripts/set_wallpaper"
 
 echo "==> Installing autostart entries"
 backup_and_copy "$DOTFILES/autostart/conky.desktop" "$CONFIG/autostart/conky.desktop"
-backup_and_copy "$DOTFILES/autostart/conky-principles.desktop" "$CONFIG/autostart/conky-principles.desktop"
 backup_and_copy "$DOTFILES/autostart/conky-moon.desktop" "$CONFIG/autostart/conky-moon.desktop"
 
 echo "==> Restoring XFCE panel/desktop/window-manager settings"
@@ -92,9 +92,8 @@ cat <<'EOF'
   5. Log out and back in (or run `xfce4-panel --restart`) to pick up the
      restored panel/desktop XFCE settings.
 
-  6. Start Conky: `conky -c ~/.config/conky/conky.conf &`,
-     `conky -c ~/.config/conky/principles.conf &`, and
+  6. Start Conky: `conky -c ~/.config/conky/conky.conf &` and
      `conky -c ~/.config/conky/moon.conf &` (or just log in -- the
-     autostart entries launch all three automatically after an 8s delay).
+     autostart entries launch both automatically after an 8s delay).
 
 EOF
