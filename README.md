@@ -10,8 +10,7 @@ match the widget so the two blend together.
   helper scripts it shells out to (`month_calendar.py`, `weather.py`), and
   `principles.conf` — a second, plain-text Conky instance anchored
   `top_left` that displays the Maxims and Core Principles pulled from the
-  family reference library's `Stats.html` (on the NAS, see
-  `/mnt/nas/files/Family Adminstration/Family Reference Library (HTML)/Stats.html`).
+  family reference library's `Stats.html`.
   It's static reference content (not live data), so if the source page's
   Maxims/Principles wording changes, this needs a manual re-copy — there's
   no automatic sync. `moon.conf` is a third instance, anchored
